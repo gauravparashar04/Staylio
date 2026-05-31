@@ -1,0 +1,264 @@
+body{
+    
+    font-family: "Plus Jakarta Sans", sans-serif !important;
+    display:flex;
+    flex-direction: column;
+    min-height: 100vh;
+}
+
+.container{
+    flex:1;
+}
+
+.navbar{
+    height:5rem;
+    background-color: white;
+}
+
+.fa-compass{
+    color:#fe424d;
+    font-size:2rem;
+}
+
+.nav-link{
+    color:#222222 !important;
+}
+
+/* Footer Styles */
+footer {
+  background-color: #1a1a1a;
+  color: #ffffff;
+  padding: 3rem 1rem;
+  margin-top: auto;
+  width: 100%;
+}
+
+.f-info {
+  max-width: 1200px;
+  margin: 0 auto;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 1.5rem;
+  text-align: center;
+}
+
+/* Social Media Icons */
+.f-info-socials {
+  display: flex;
+  gap: 1.5rem;
+  justify-content: center;
+  margin-bottom: 0.5rem;
+}
+
+.f-info-socials i {
+  font-size: 2rem;
+  cursor: pointer;
+  transition: all 0.3s ease;
+  color: #ffffff;
+}
+
+.f-info-socials i:hover {
+  transform: translateY(-3px);
+  opacity: 0.8;
+}
+
+/* Individual social icon hover colors */
+.f-info-socials .fa-square-facebook:hover {
+  color: #1877f2;
+}
+
+.f-info-socials .fa-square-instagram:hover {
+  color: #e4405f;
+}
+
+.f-info-socials .fa-square-linkedin:hover {
+  color: #0a66c2;
+}
+
+/* Copyright Text */
+.f-info div:nth-child(2) {
+  font-size: 0.9rem;
+  color: #cccccc;
+}
+
+/* Links Section */
+.f-info-links {
+  display: flex;
+  gap: 2rem;
+  justify-content: center;
+  margin-top: 0.5rem;
+}
+
+.f-info-links a {
+  color: #ffffff;
+  text-decoration: none;
+  font-size: 0.9rem;
+  transition: all 0.3s ease;
+  position: relative;
+}
+
+.f-info-links a:hover {
+  color: #cccccc;
+}
+
+/* Optional: Add underline effect on hover */
+.f-info-links a::after {
+  content: '';
+  position: absolute;
+  width: 0;
+  height: 1px;
+  bottom: -2px;
+  left: 0;
+  background-color: #ffffff;
+  transition: width 0.3s ease;
+}
+
+.f-info-links a:hover::after {
+  width: 100%;
+}
+
+/* Responsive Design */
+@media (max-width: 768px) {
+  footer {
+    padding: 2rem 1rem;
+  }
+  
+  .f-info {
+    gap: 1.2rem;
+  }
+  
+  .f-info-socials i {
+    font-size: 1.75rem;
+  }
+  
+  .f-info-links {
+    gap: 1.5rem;
+  }
+  
+  .f-info div:nth-child(2) {
+    font-size: 0.8rem;
+  }
+}
+
+@media (max-width: 480px) {
+  .f-info-socials {
+    gap: 1.2rem;
+  }
+  
+  .f-info-socials i {
+    font-size: 1.5rem;
+  }
+  
+  .f-info-links {
+    gap: 1.2rem;
+  }
+  
+  .f-info-links a {
+    font-size: 0.8rem;
+  }
+}
+
+.listing-card{
+    border: none !important;
+    margin-bottom: 2rem;
+}
+
+.card-img-top{
+    border-radius: 1rem !important;
+    width:100% !important;
+    object-fit: cover !important;
+}
+
+.card-body{
+    padding: 0 !important;
+}
+
+.card-text p{
+    font-weight:400 !important;
+}
+
+.listing-link{
+    text-decoration: none !important;
+    
+}
+
+.card-img-overlay{
+    opacity: 0;
+}
+
+.card-img-overlay:hover{
+    opacity: 0.2;
+    background-color: white !important;
+}
+
+.add-btn{
+    background-color:#fe424d !important;
+    border:none !important;
+}
+
+.edit-btn{
+     background-color:#fe424d !important;
+    border:none !important;
+}
+
+
+
+.show-img{
+    height:30vh;
+}
+
+.btns{
+    display:flex;
+}
+
+.show-card{
+    padding-left:0;
+    padding-right: 0;
+}
+
+
+/* Mapbox Styles */
+#map {
+    height:100px;
+    width:100px
+}
+
+
+/* Premium adjustments for the details page */
+.show-img-container {
+  height: 450px;
+  border-radius: 16px;
+  overflow: hidden;
+  box-shadow: 0 4px 12px rgba(0, 0, 0, 0.05);
+}
+
+.show-img-container img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+}
+
+#map {
+  height: 350px;
+  width: 100%;
+  border-radius: 16px;
+  border: 1px solid #e5e7eb;
+}
+
+.brand-btn {
+  background-color: #ff385c !important;
+  color: white !important;
+  border: none !important;
+  font-weight: 600;
+}
+
+.brand-btn:hover {
+  background-color: #e31c5f !important;
+}
+
+.review-card {
+  border: 1px solid #eaeaea !important;
+  border-radius: 12px !important;
+  box-shadow: 0 2px 4px rgba(0,0,0,0.02);
+}

@@ -1,0 +1,73 @@
+<% layout("/layouts/boilerplate") %>
+
+<div class="row justify-content-center align-items-center mt-5 mb-5">
+  <div class="col-12 col-sm-8 col-md-6 col-lg-4">
+    
+    <div class="card shadow-sm p-4 rounded-4 border-light-subtle">
+      <div class="card-body">
+        
+        <h2 class="card-title font-weight-bold mb-4 text-dark text-start">
+          Signup on Staylio
+        </h2>
+
+        <form action="/signup" method="POST" class="needs-validation" novalidate>
+
+          <div class="mb-3">
+            <label for="username" class="form-label text-secondary fw-semibold">Username</label>
+            <input 
+              name="username" 
+              id="username" 
+              type="text" 
+              class="form-control form-control-lg fs-6" 
+              placeholder="Enter a username"
+              required
+            >
+            <div class="valid-feedback">Looks good!</div>
+            <div class="invalid-feedback">Please choose a username.</div>
+          </div>
+
+          <div class="mb-3">
+            <label for="email" class="form-label text-secondary fw-semibold">Email</label>
+            <input 
+              name="email" 
+              id="email" 
+              type="email" 
+              class="form-control form-control-lg fs-6" 
+              placeholder="name@example.com"
+              required
+            >
+            <div class="invalid-feedback">Please enter a valid email address.</div>
+          </div>
+
+          <div class="mb-3">
+            <label for="password" class="form-label text-secondary fw-semibold">Password</label>
+            <input 
+              name="password" 
+              id="password" 
+              type="password" 
+              class="form-control form-control-lg fs-6" 
+              placeholder="••••••••"
+              required
+            >
+            <div class="invalid-feedback">Please enter a password.</div>
+          </div>
+
+          <div class="d-grid mt-4">
+            <button class="btn btn-lg text-white fw-bold" style="background-color: #ff385c;">
+              Sign Up
+            </button>
+          </div>
+
+        </form>
+
+        <hr class="text-muted my-4">
+        <div class="text-center">
+          <span class="text-muted small">Already on Staylio? </span>
+          <a href="/login" class="small fw-bold text-decoration-none" style="color: #ff385c;">Log in</a>
+        </div>
+
+      </div>
+    </div>
+
+  </div>
+</div>
